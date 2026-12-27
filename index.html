@@ -7,13 +7,59 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
-    <title>Open Thatta: explore Thatta, Sindh in your browser</title>
-    <meta name="google-site-verification" content="R3DNnTfQ3mmA95k7RrQ1wYnBB91rH3-1jHMnQAQj8sA" />
-    <meta name="description" content="Walk, drive, take a taxi, paraglide or fly around Thatta, Sindh — from Shah Jahan Mosque and Makli Necropolis to Keenjhar Lake and the Thatta–Sujawal Bridge." />
+    <title>Open Thatta (کليل ٺٽو): explore Thatta, Sindh in 3D</title>
+    <link rel="canonical" href="https://open-thatta.amplify.app/" />
+    <link rel="alternate" hreflang="en" href="https://open-thatta.amplify.app/" />
+    <link rel="alternate" hreflang="sd" href="https://open-thatta.amplify.app/?lang=sd" />
+    <link rel="alternate" hreflang="x-default" href="https://open-thatta.amplify.app/" />
+    <meta name="description" content="Explore Thatta, Sindh in an interactive bilingual (English &amp; Sindhi) 3D browser world — Shah Jahan Mosque, Makli Necropolis, Qadam Gah Mola Ali, Kalan Kot Fort, Keenjhar Lake, Haleji Lake, Doolah Darya Khan Bridge, LUMHS University, and Sindh University Campus." />
+    <meta name="keywords" content="Open Thatta, کليل ٺٽو, Thatta 3D map, Shah Jahan Mosque 3D, Makli Necropolis virtual tour, Keenjhar Lake, Haleji Lake, Kalan Kot Fort, Doolah Darya Khan Bridge, Sindh, Pakistan" />
     <meta property="og:site_name" content="Open Thatta" />
-    <meta property="og:title" content="Explore Thatta, Sindh in your browser" />
-    <meta property="og:description" content="Walk, drive, take a taxi, paraglide or fly around Thatta, Sindh — from Shah Jahan Mosque and Makli Necropolis to Keenjhar Lake and the Thatta–Sujawal Bridge." />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://open-thatta.amplify.app/" />
+    <meta property="og:title" content="Open Thatta (کليل ٺٽو) — Explore Thatta, Sindh in 3D" />
+    <meta property="og:description" content="Walk, drive, take a taxi, paraglide, fly or drone around Thatta, Sindh — featuring Shah Jahan Mosque, Makli Necropolis, Keenjhar Lake, Haleji Lake, Kalan Kot Fort, and Doolah Darya Khan Bridge." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Open Thatta (کليل ٺٽو) — Explore Thatta, Sindh in 3D" />
+    <meta name="twitter:description" content="Interactive bilingual (English &amp; Sindhi) 3D explorer of Thatta, Sindh, Pakistan." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Open Thatta",
+        "alternateName": "کليل ٺٽو",
+        "url": "https://open-thatta.amplify.app/",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "Web browser (WebGL)",
+        "inLanguage": ["en", "sd"],
+        "isAccessibleForFree": true,
+        "description": "Interactive bilingual 3D browser explorer of Thatta, Sindh, Pakistan built from open map data and custom Blender 3D landmarks.",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Thatta, Sindh, Pakistan",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 24.747,
+            "longitude": 67.928
+          }
+        },
+        "about": [
+          "Shah Jahan Mosque Thatta",
+          "Makli Necropolis",
+          "Qadam Gah Mola Ali",
+          "Kalan Kot Fort",
+          "Keenjhar Lake",
+          "Noori Jam Tamachi Mazhaar",
+          "Haleji Lake",
+          "Doolah Darya Khan Bridge",
+          "LUMHS Medical University Thatta",
+          "City Museum, Library & Cultural Complex Thatta",
+          "Sports Complex Thatta",
+          "University of Sindh Campus Thatta",
+          "Government Degree College Thatta"
+        ]
+      }
+    </script>
   </head>
   <body>
     <canvas id="view"></canvas>
@@ -89,6 +135,22 @@
       &copy; Airbus Defence and Space GmbH 2014&ndash;2018, provided under COPERNICUS by the European Union and ESA; all rights reserved &middot;
       Weather: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0)
     </p>
+    <noscript>
+      <main style="max-width:720px;margin:2rem auto;padding:1rem;font-family:system-ui,sans-serif;line-height:1.6;">
+        <h1>Open Thatta (کليل ٺٽو)</h1>
+        <p>Interactive bilingual (English &amp; Sindhi) 3D browser explorer of Thatta, Sindh, Pakistan. Enable JavaScript and WebGL to walk, drive, ride, paraglide, fly, or drone over:</p>
+        <ul>
+          <li>Shah Jahan Mosque — شاھ جھان مسجد</li>
+          <li>Makli Necropolis (Mirza Isa Khan Tarkhan, Diwan Shurfa Khan, Mirza Jani Tarkhan, Jam Nizamuddin II, Jam Mubarak Khan) — مڪلي قبرستان</li>
+          <li>Qadam Gah Mola Ali — قدم گاھ مولا علي</li>
+          <li>Kalan Kot Fort — ڪلان ڪوٽ قلعو</li>
+          <li>Keenjhar Lake &amp; Noori Jam Tamachi Mazhaar — ڪينجهر ڍنڍ ۽ نوري ڄام تماچي مزار</li>
+          <li>Haleji Lake Wildlife Sanctuary — هاليجي ڍنڍ</li>
+          <li>Doolah Darya Khan Bridge (Thatta–Sujawal Bridge) — دولھ دريا خان پل</li>
+          <li>LUMHS Medical University, Sindh University Campus, Degree College, Cultural Complex &amp; Museum, Sports Complex Thatta</li>
+        </ul>
+      </main>
+    </noscript>
     <p id="status" role="status">Loading the city&hellip;</p>
     <script type="module" src="/src/main.ts"></script>
   </body>
